@@ -1,0 +1,20 @@
+{
+  "name": "esp_idf_sbom",
+  "package": "esp-idf-sbom",
+  "version": "1.0.0",
+  "title": "مكتبة esp_idf_sbom — مكتبة esp_idf_sbom للغة APL للغة APL",
+  "description": "مكتبة esp_idf_sbom للغة APL. كلمات عربية للغة APL تلف حزمة esp_idf_sbom.",
+  "entry": "esp_idf_sbom_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "esp-idf-sbom"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "esp_idf_sbom"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-esp_idf_sbom"
+}
